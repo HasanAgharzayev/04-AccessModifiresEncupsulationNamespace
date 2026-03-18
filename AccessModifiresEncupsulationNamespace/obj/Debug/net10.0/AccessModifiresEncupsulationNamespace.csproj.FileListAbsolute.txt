@@ -1,0 +1,15 @@
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.AssemblyInfoInputs.cache
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.AssemblyInfo.cs
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.csproj.CoreCompileInputs.cache
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.sourcelink.json
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\bin\Debug\net10.0\AccessModifiresEncupsulationNamespace.exe
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\bin\Debug\net10.0\AccessModifiresEncupsulationNamespace.deps.json
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\bin\Debug\net10.0\AccessModifiresEncupsulationNamespace.runtimeconfig.json
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\bin\Debug\net10.0\AccessModifiresEncupsulationNamespace.dll
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\bin\Debug\net10.0\AccessModifiresEncupsulationNamespace.pdb
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.dll
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\refint\AccessModifiresEncupsulationNamespace.dll
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.pdb
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\AccessModifiresEncupsulationNamespace.genruntimeconfig.cache
+C:\Users\hesen\source\repos\Encupsulation\AccessModifiresEncupsulationNamespace\obj\Debug\net10.0\ref\AccessModifiresEncupsulationNamespace.dll
